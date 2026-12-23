@@ -1,0 +1,31 @@
+.table
+{
+width: 100%;
+border-collapse:collapse;
+font:Arial;
+font-size:16px;
+}
+
+th
+{
+background-color:#243247;
+color:white;
+padding:14px;
+text-align:left;
+}
+
+td{
+padding 12px 14px;
+border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even)
+{
+background-color:#f5f7fa;
+}
+
+tr:hover
+{
+background-color: #e8f0fe;
+transictin:0.3s
+}
